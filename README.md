@@ -24,8 +24,8 @@ The trained layer that combines the agent with foundation-model features, and th
 - [Claude Code](https://claude.com/claude-code), signed in, to run the agent sessions. Claude Opus 5.5 needs version 2.1.280 or newer (`claude --version`).
 
 ```bash
-git clone <this repository>
-cd ZeSTA
+git clone https://github.com/zhangjinwei12138-collab/histology-agent.git
+cd histology-agent
 pip install -e .
 zesta --help
 ```
