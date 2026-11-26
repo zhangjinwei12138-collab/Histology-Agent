@@ -174,6 +174,10 @@ pytest tests
 
 The tests build a small synthetic slide and run every step except the agent itself.
 
+## License
+
+The code is released under the MIT License (see [LICENSE](LICENSE)).
+
 ## Citation
 
 ```
