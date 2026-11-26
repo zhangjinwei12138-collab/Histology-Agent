@@ -1,0 +1,54 @@
+{
+ "kind": "tiles",
+ "title": "H&E image tiles of colorectal tissue",
+ "sample": "Human colorectal cancer and normal colon tissue: tiles from H&E-stained sections (formalin-fixed, paraffin-embedded) of many patients",
+ "categories": [
+  {
+   "name": "adipose",
+   "definition": "mature fat cells: large empty-looking vacuoles with thin membranes and flattened nuclei at the edge"
+  },
+  {
+   "name": "background",
+   "definition": "no tissue: empty slide background"
+  },
+  {
+   "name": "debris",
+   "definition": "necrotic debris: granular eosinophilic material with nuclear fragments and dying cells, sometimes with blood"
+  },
+  {
+   "name": "lymphocytes",
+   "definition": "dense aggregates of lymphocytes: closely packed small round dark nuclei with scant cytoplasm"
+  },
+  {
+   "name": "mucus",
+   "definition": "extracellular mucin: pale, wispy or homogeneous acellular material, sometimes with a few floating cells"
+  },
+  {
+   "name": "smooth muscle",
+   "definition": "bundles of spindle cells with elongated blunt-ended nuclei and abundant eosinophilic cytoplasm"
+  },
+  {
+   "name": "normal colon mucosa",
+   "definition": "regular, evenly spaced crypts lined by columnar cells with goblet cells and basal nuclei, with lamina propria between them"
+  },
+  {
+   "name": "cancer-associated stroma",
+   "definition": "fibrous stroma around the tumour: fibroblasts and collagen with vessels and scattered inflammatory cells, without carcinoma glands"
+  },
+  {
+   "name": "colorectal adenocarcinoma epithelium",
+   "definition": "malignant glandular epithelium: crowded, irregular glands or sheets of cells with enlarged, stratified, dark nuclei"
+  }
+ ],
+ "label_map": {
+  "ADI": "adipose",
+  "BACK": "background",
+  "DEB": "debris",
+  "LYM": "lymphocytes",
+  "MUC": "mucus",
+  "MUS": "smooth muscle",
+  "NORM": "normal colon mucosa",
+  "STR": "cancer-associated stroma",
+  "TUM": "colorectal adenocarcinoma epithelium"
+ }
+}

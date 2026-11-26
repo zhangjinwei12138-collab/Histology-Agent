@@ -1,0 +1,37 @@
+{
+ "kind": "section",
+ "title": "a prostate cancer H&E section",
+ "sample": "Human prostate: a prostate cancer section from a radical prostatectomy, H&E stained",
+ "spots": "spots 55 µm in diameter, 100 µm apart",
+ "tile_um": 112,
+ "categories": [
+  {
+   "name": "stroma",
+   "definition": "fibromuscular prostatic stroma: smooth muscle bundles and collagen with fibroblasts and vessels, without glands"
+  },
+  {
+   "name": "benign glands",
+   "definition": "benign prostatic glands, including hyperplasia and atrophy: glands with papillary infoldings, pale luminal cells and a basal cell layer, sometimes with corpora amylacea"
+  },
+  {
+   "name": "cancer grade group 1",
+   "definition": "prostatic adenocarcinoma, Gleason score 3+3=6: only well-formed, discrete small glands with a single cell layer, infiltrating between benign structures"
+  },
+  {
+   "name": "cancer grade group 2",
+   "definition": "prostatic adenocarcinoma, Gleason score 3+4=7: mostly well-formed small glands (pattern 3) with a smaller component of fused, poorly formed or cribriform glands (pattern 4)"
+  },
+  {
+   "name": "cancer grade group 4 cribriform",
+   "definition": "prostatic adenocarcinoma, Gleason score 4+4=8, cribriform: large glands or sheets of tumour cells perforated by multiple punched-out lumens"
+  }
+ ],
+ "label_map": {
+  "Stroma": "stroma",
+  "Benign": "benign glands",
+  "Benign*": "benign glands",
+  "GG1": "cancer grade group 1",
+  "GG2": "cancer grade group 2",
+  "GG4 Cribriform": "cancer grade group 4 cribriform"
+ }
+}

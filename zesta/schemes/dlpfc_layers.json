@@ -1,0 +1,46 @@
+{
+ "kind": "section",
+ "title": "a human brain cortex H&E section",
+ "sample": "Human brain: a section of adult dorsolateral prefrontal cortex (fresh frozen), H&E stained",
+ "spots": "spots 55 µm in diameter, 100 µm apart",
+ "tile_um": 112,
+ "categories": [
+  {
+   "name": "layer 1",
+   "definition": "molecular layer, the outermost cortical layer under the pia: mostly neuropil with few, scattered small nuclei"
+  },
+  {
+   "name": "layer 2",
+   "definition": "external granular layer: a thin band of densely packed small round neurons just beneath layer 1"
+  },
+  {
+   "name": "layer 3",
+   "definition": "external pyramidal layer: a thick layer of small to medium pyramidal neurons, larger with depth and less densely packed than layer 2"
+  },
+  {
+   "name": "layer 4",
+   "definition": "internal granular layer: a thin band of densely packed small granule (stellate) neurons between layers 3 and 5"
+  },
+  {
+   "name": "layer 5",
+   "definition": "internal pyramidal layer: large pyramidal neurons, more sparsely packed than in the layers above and below"
+  },
+  {
+   "name": "layer 6",
+   "definition": "multiform layer, the deepest cortical layer: smaller neurons of varied shape among increasing numbers of fibres, bordering the white matter"
+  },
+  {
+   "name": "white matter",
+   "definition": "myelinated fibre tracts beneath the cortex: no neuronal cell bodies, many small dark glial nuclei, often in rows"
+  }
+ ],
+ "label_map": {
+  "L1": "layer 1",
+  "L2": "layer 2",
+  "L3": "layer 3",
+  "L4": "layer 4",
+  "L5": "layer 5",
+  "L6": "layer 6",
+  "WM": "white matter"
+ }
+}

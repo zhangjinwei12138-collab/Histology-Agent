@@ -1,0 +1,21 @@
+{
+ "kind": "section",
+ "title": "a kidney cancer H&E section",
+ "sample": "Human kidney: a clear cell renal cell carcinoma section, H&E stained",
+ "spots": "spots 55 µm in diameter, 100 µm apart",
+ "tile_um": 112,
+ "categories": [
+  {
+   "name": "tertiary lymphoid structure",
+   "definition": "a dense, organised aggregate of lymphocytes in or next to the tumour (a B-cell follicle with a T-cell zone, sometimes with a germinal centre)"
+  },
+  {
+   "name": "no tertiary lymphoid structure",
+   "definition": "everything else: tumour cells, stroma, vessels, necrosis, haemorrhage, normal kidney, or scattered immune cells that do not form a dense organised aggregate"
+  }
+ ],
+ "label_map": {
+  "TLS": "tertiary lymphoid structure",
+  "NO_TLS": "no tertiary lymphoid structure"
+ }
+}

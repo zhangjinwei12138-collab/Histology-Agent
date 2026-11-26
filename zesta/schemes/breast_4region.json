@@ -1,0 +1,31 @@
+{
+ "kind": "section",
+ "title": "a breast cancer H&E section",
+ "sample": "Human breast: a breast cancer section (fresh frozen), H&E stained",
+ "spots": "spots 55 µm in diameter, 100 µm apart",
+ "tile_um": 112,
+ "categories": [
+  {
+   "name": "invasive carcinoma",
+   "definition": "carcinoma cells infiltrating the stroma as sheets, nests, cords or single cells, outside any preserved duct outline"
+  },
+  {
+   "name": "carcinoma in situ",
+   "definition": "carcinoma cells filling ducts or lobules whose rounded outline is preserved (ductal or lobular carcinoma in situ)"
+  },
+  {
+   "name": "tumor edge",
+   "definition": "the zone around the tumour: stroma, inflammation and scattered tumour cells at the interface between carcinoma and normal tissue"
+  },
+  {
+   "name": "healthy tissue",
+   "definition": "breast tissue away from the tumour: normal ducts and lobules, fibrous stroma and fat"
+  }
+ ],
+ "label_map": {
+  "Invasive": "invasive carcinoma",
+  "Tumor": "carcinoma in situ",
+  "Surrounding tumor": "tumor edge",
+  "Healthy": "healthy tissue"
+ }
+}

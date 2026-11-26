@@ -1,0 +1,21 @@
+{
+ "kind": "section",
+ "title": "a breast cancer H&E section",
+ "sample": "Human breast: a breast cancer section (formalin-fixed, paraffin-embedded), H&E stained",
+ "spots": "spots 55 µm in diameter, 100 µm apart",
+ "tile_um": 112,
+ "categories": [
+  {
+   "name": "tumor",
+   "definition": "breast carcinoma, invasive or in situ: carcinoma cells in sheets, nests, cords or filling ducts"
+  },
+  {
+   "name": "non-tumor",
+   "definition": "tissue without carcinoma: normal ducts and lobules, fibrous or loose stroma, fat, vessels, immune cells"
+  }
+ ],
+ "label_map": {
+  "Tumor": "tumor",
+  "Non Tumor": "non-tumor"
+ }
+}

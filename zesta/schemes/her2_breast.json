@@ -1,0 +1,33 @@
+{
+ "kind": "section",
+ "title": "a breast cancer H&E section",
+ "sample": "Human breast: a HER2-positive breast cancer section, H&E stained",
+ "spots": "spots 100 µm in diameter, 200 µm apart",
+ "tile_um": 110,
+ "categories": [
+  {
+   "name": "invasive cancer",
+   "definition": "carcinoma cells infiltrating the stroma as sheets, nests, cords or single cells, outside any preserved duct outline"
+  },
+  {
+   "name": "cancer in situ",
+   "definition": "carcinoma cells filling ducts whose rounded outline is preserved (ductal carcinoma in situ: solid, cribriform or comedo pattern, sometimes with central necrosis)"
+  },
+  {
+   "name": "breast glands",
+   "definition": "normal or benign breast ducts and lobules (acini with bland epithelium and myoepithelium) and their loose specialised stroma"
+  },
+  {
+   "name": "immune infiltrate",
+   "definition": "areas dominated by dense lymphocytes or plasma cells (lymphoid aggregates, heavily inflamed stroma)"
+  },
+  {
+   "name": "connective tissue",
+   "definition": "fibrous or collagenous stroma with fibroblasts and vessels, without tumour cells"
+  },
+  {
+   "name": "adipose tissue",
+   "definition": "mature fat cells"
+  }
+ ]
+}

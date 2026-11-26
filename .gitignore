@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+# work folders hold tiles, keys and answers; keep them out of the repository
+work/
+work_*/

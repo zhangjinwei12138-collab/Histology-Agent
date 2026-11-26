@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zesta"
+version = "0.1.0"
+description = "ZeSTA: a training-free multimodal LLM agent for tissue region recognition and spatial gene expression prediction from H&E"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "pandas",
+    "pillow",
+    "h5py",
+    "anndata",
+    "scikit-learn",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+zesta = "zesta.cli:main"
+
+[tool.setuptools]
+packages = ["zesta"]
+
+[tool.setuptools.package-data]
+zesta = ["schemes/*.json"]
